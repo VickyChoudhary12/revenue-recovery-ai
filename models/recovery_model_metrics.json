@@ -1,0 +1,11 @@
+{
+    "accuracy": 0.664927536231884,
+    "roc_auc": 0.7185411862765544,
+    "precision": 0.6319690621978731,
+    "recall": 0.6263174704567231,
+    "f1": 0.6291305742701315,
+    "test_rows": 6900,
+    "train_recovery_events": 5518,
+    "test_recovery_events": 1380,
+    "split_strategy": "GroupShuffleSplit"
+}
